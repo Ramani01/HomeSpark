@@ -189,17 +189,17 @@
                 </div>
             </div>
 
-            <!-- Laundry & Ironing -->
+            <!-- Maid Services -->
             <div data-aos="fade-up" data-aos-delay="400"
                 class="bg-white border p-6 rounded-3xl relative overflow-hidden group">
                 <div class="w-12 h-12 flex items-center justify-center bg-orange-100 text-[#F97316] rounded-2xl mb-6">
-                    <i class="fa-solid fa-shirt fa-lg"></i>
+                    <i class="fa-solid fa-broom fa-lg"></i>
                 </div>
-                <h3 class="font-semibold text-2xl">Laundry &amp; Ironing</h3>
-                <p class="mt-2 text-slate-600">Wash, fold, and perfectly ironed clothes.</p>
+                <h3 class="font-semibold text-2xl">Maid Services</h3>
+                <p class="mt-2 text-slate-600">Professional, verified, and reliable housekeeping help.</p>
                 <div class="mt-5 flex items-center justify-between">
-                    <div class="font-bold text-xl">Starts at ₹499/hr</div>
-                    <button onclick="scrollToContactAndSelect('Laundry &amp; Ironing')"
+                    <div class="font-bold text-xl">Starts at ₹799</div>
+                    <button onclick="scrollToContactAndSelect('Maid Services')"
                         class="px-5 py-2 text-sm font-semibold border border-[#0E7490] text-[#0E7490] hover:bg-[#0E7490] hover:text-white rounded-2xl transition-all">Book
                         Now</button>
                 </div>
@@ -388,7 +388,7 @@
                             <option value="Cooking &amp; Meal Prep">Cooking &amp; Meal Prep (₹5999/month)</option>
                             <option value="Full House Cleaning">Full House Cleaning (Starts at ₹2999)</option>
                             <option value="Bathroom Deep Clean">Bathroom Deep Clean (₹499/unit)</option>
-                            <option value="Laundry &amp; Ironing">Laundry &amp; Ironing (₹499/hr)</option>
+                            <option value="Maid Services">Maid Services (Starts at ₹799)</option>
                             <option value="Window Cleaning">Window Cleaning (₹499/hr)</option>
                             <option value="Move In / Move Out">Move In / Move Out (Starts at ₹2999)</option>
                         </select>
@@ -993,6 +993,8 @@
                 finalPrice = document.getElementById('house-price-display')?.textContent || '';
             } else if (service.includes('Dish') || service.includes('Cooking')) {
                 finalPrice = document.getElementById('main-price-display')?.textContent || '';
+            } else if (service.includes('Maid')) {
+                finalPrice = '₹799';
             }
 
             const formData = {

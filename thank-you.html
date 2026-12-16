@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Thank You • HomeSparks</title>
+    <link rel="icon" type="image/png" href="uploads/upload_1.png">
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
@@ -62,7 +63,17 @@
                         <i class="fa-solid fa-calendar-check"></i>
                         <span>Book Now</span>
                     </a>
+                    <button type="button" onclick="toggleMobileMenu()" aria-label="Toggle Menu"
+                        class="md:hidden w-9 h-9 rounded-xl border border-slate-200 flex items-center justify-center text-slate-700 hover:bg-slate-100">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
                 </div>
+            </div>
+            <div id="mobile-menu" class="hidden md:hidden pb-4 pt-2 border-t border-slate-100 space-y-2 text-sm font-medium">
+                <a href="index.html#services" class="block py-2 px-3 rounded-xl hover:bg-slate-50">Services</a>
+                <a href="index.html#how-it-works" class="block py-2 px-3 rounded-xl hover:bg-slate-50">How It Works</a>
+                <a href="index.html#contact" class="block py-2 px-3 rounded-xl hover:bg-slate-50">Contact</a>
+                <a href="index.html#payments" class="block py-2 px-3 rounded-xl hover:bg-slate-50">Payments &amp; UPI</a>
             </div>
         </div>
     </nav>
@@ -91,11 +102,18 @@
                 contact you shortly to confirm your cleaning service.
             </p>
 
-            <a href="index.html"
-                class="inline-flex items-center gap-2 px-8 py-4 bg-[#F97316] hover:bg-orange-600 text-white font-bold text-lg rounded-full transition-all shadow-lg hover:shadow-xl hover:-translate-y-1">
-                <i class="fa-solid fa-arrow-left"></i>
-                Return to Homepage
-            </a>
+            <div class="flex flex-wrap items-center justify-center gap-3">
+                <a href="index.html#payments"
+                    class="inline-flex items-center gap-2 px-7 py-4 bg-[#0E7490] hover:bg-[#085a72] text-white font-bold text-base sm:text-lg rounded-full transition-all shadow-lg hover:shadow-xl hover:-translate-y-1">
+                    <i class="fa-solid fa-qrcode"></i>
+                    Pay Now via UPI
+                </a>
+                <a href="index.html"
+                    class="inline-flex items-center gap-2 px-7 py-4 bg-[#F97316] hover:bg-orange-600 text-white font-bold text-base sm:text-lg rounded-full transition-all shadow-lg hover:shadow-xl hover:-translate-y-1">
+                    <i class="fa-solid fa-arrow-left"></i>
+                    Return to Homepage
+                </a>
+            </div>
         </div>
     </div>
 
@@ -143,16 +161,18 @@
                 <div class="min-w-0">
                     <h4 class="text-white font-semibold mb-6">Services</h4>
                     <ul class="space-y-4 text-sm">
-                        <li><a href="index.html#services" class="hover:text-[#F97316] transition-colors">Dish
+                        <li><a href="dish-washing.html" class="hover:text-[#F97316] transition-colors">Dish
                                 Washing</a></li>
-                        <li><a href="index.html#services" class="hover:text-[#F97316] transition-colors">Cooking
+                        <li><a href="cooking-meal-prep.html" class="hover:text-[#F97316] transition-colors">Cooking
                                 Service</a></li>
-                        <li><a href="coming-soon.html" class="hover:text-[#F97316] transition-colors">Deep Cleaning</a>
+                        <li><a href="full-house-cleaning.html" class="hover:text-[#F97316] transition-colors">Deep Cleaning</a>
                         </li>
-                        <li><a href="coming-soon.html" class="hover:text-[#F97316] transition-colors">Move In/Out</a>
+                        <li><a href="bathroom-deep-cleaning.html" class="hover:text-[#F97316] transition-colors">Bathroom Deep Clean</a>
                         </li>
-                        <li><a href="coming-soon.html" class="hover:text-[#F97316] transition-colors">Window
-                                Cleaning</a></li>
+                        <li><a href="maid-services.html" class="hover:text-[#F97316] transition-colors">Maid Services</a>
+                        </li>
+                        <li><a href="move-in-move-out.html" class="hover:text-[#F97316] transition-colors">Move In/Out</a>
+                        </li>
                     </ul>
                 </div>
 
@@ -257,8 +277,18 @@
         </div>
     </footer>
 
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/918985571372?text=Hi%20HomeSparks,%20I%20just%20submitted%20a%20booking%20request."
+        target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp"
+        class="fixed bottom-5 right-5 z-50 w-14 h-14 bg-[#25D366] hover:bg-emerald-600 text-white rounded-full shadow-lg hover:shadow-xl flex items-center justify-center transition-all hover:scale-105">
+        <i class="fa-brands fa-whatsapp text-3xl"></i>
+    </a>
+
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script>
+        function toggleMobileMenu() {
+            document.getElementById('mobile-menu')?.classList.toggle('hidden');
+        }
         AOS.init({
             duration: 800,
             once: true,

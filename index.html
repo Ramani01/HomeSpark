@@ -15,6 +15,7 @@
     <meta property="og:url" content="https://www.yourdomain.com/">
     <meta property="og:image" content="https://www.yourdomain.com/uploads/upload_1.png">
     <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/png" href="uploads/upload_1.png">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -28,7 +29,7 @@
         "@type": "AggregateOffer",
         "priceCurrency": "INR",
         "lowPrice": "499",
-        "highPrice": "5999"
+        "highPrice": "19999"
       }
     }
     </script>
@@ -95,7 +96,17 @@
                         <i class="fa-solid fa-calendar-check"></i>
                         <span>Book Now</span>
                     </a>
+                    <button type="button" onclick="toggleMobileMenu()" aria-label="Toggle Menu"
+                        class="md:hidden w-9 h-9 rounded-xl border border-slate-200 flex items-center justify-center text-slate-700 hover:bg-slate-100">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
                 </div>
+            </div>
+            <div id="mobile-menu" class="hidden md:hidden pb-4 pt-2 border-t border-slate-100 space-y-2 text-sm font-medium">
+                <a href="#services" onclick="toggleMobileMenu()" class="block py-2 px-3 rounded-xl hover:bg-slate-50">Services</a>
+                <a href="#how-it-works" onclick="toggleMobileMenu()" class="block py-2 px-3 rounded-xl hover:bg-slate-50">How It Works</a>
+                <a href="#contact" onclick="toggleMobileMenu()" class="block py-2 px-3 rounded-xl hover:bg-slate-50">Contact</a>
+                <a href="#payments" onclick="toggleMobileMenu()" class="block py-2 px-3 rounded-xl hover:bg-slate-50">Payments &amp; UPI</a>
             </div>
         </div>
     </nav>
@@ -147,10 +158,14 @@
                 <div class="w-12 h-12 flex items-center justify-center bg-orange-100 text-[#F97316] rounded-2xl mb-6">
                     <i class="fa-solid fa-utensils fa-lg"></i>
                 </div>
-                <h3 class="font-semibold text-2xl">Dish Washing &amp; Kitchen</h3>
-                <p class="mt-2 text-slate-600">Flexible plans with professional cleaning.</p>
-                <div class="mt-5 flex items-center justify-between">
-                    <div class="font-bold text-xl">Starts at ₹499/hr</div>
+                <h3 class="font-semibold text-2xl">
+                    <a href="dish-washing.html" class="hover:text-[#0E7490] transition-colors">Dish Washing &amp; Kitchen</a>
+                </h3>
+                <p class="mt-2 text-slate-600">Daily dish washing &amp; kitchen cleanup (Starts at ₹4,999/month).</p>
+                <div class="mt-5 flex items-center justify-between gap-2">
+                    <a href="dish-washing.html"
+                        class="px-5 py-2 text-sm font-semibold border border-[#F97316] text-[#F97316] hover:bg-[#F97316] hover:text-white rounded-2xl transition-all">View
+                        Plans</a>
                     <button onclick="scrollToContactAndSelect('Dish Washing &amp; Kitchen')"
                         class="px-5 py-2 text-sm font-semibold border border-[#0E7490] text-[#0E7490] hover:bg-[#0E7490] hover:text-white rounded-2xl transition-all">Book
                         Now</button>
@@ -163,10 +178,14 @@
                 <div class="w-12 h-12 flex items-center justify-center bg-orange-100 text-[#F97316] rounded-2xl mb-6">
                     <i class="fa-solid fa-house fa-lg"></i>
                 </div>
-                <h3 class="font-semibold text-2xl">Full House Cleaning</h3>
-                <p class="mt-2 text-slate-600">Complete top-to-bottom cleaning for your home.</p>
-                <div class="mt-5 flex items-center justify-between">
-                    <div class="font-bold text-xl">Starts at ₹2999</div>
+                <h3 class="font-semibold text-2xl">
+                    <a href="full-house-cleaning.html" class="hover:text-[#0E7490] transition-colors">Full House Cleaning</a>
+                </h3>
+                <p class="mt-2 text-slate-600">Standard &amp; Deep Cleaning (2 BHK from ₹9,999, 3 BHK from ₹19,999).</p>
+                <div class="mt-5 flex items-center justify-between gap-2">
+                    <a href="full-house-cleaning.html"
+                        class="px-5 py-2 text-sm font-semibold border border-[#F97316] text-[#F97316] hover:bg-[#F97316] hover:text-white rounded-2xl transition-all">View
+                        Plans</a>
                     <button onclick="scrollToContactAndSelect('Full House Cleaning')"
                         class="px-5 py-2 text-sm font-semibold border border-[#0E7490] text-[#0E7490] hover:bg-[#0E7490] hover:text-white rounded-2xl transition-all">Book
                         Now</button>
@@ -179,10 +198,14 @@
                 <div class="w-12 h-12 flex items-center justify-center bg-orange-100 text-[#F97316] rounded-2xl mb-6">
                     <i class="fa-solid fa-bath fa-lg"></i>
                 </div>
-                <h3 class="font-semibold text-2xl">Bathroom Deep Clean</h3>
-                <p class="mt-2 text-slate-600">Sanitization and deep stain removal.</p>
-                <div class="mt-5 flex items-center justify-between">
-                    <div class="font-bold text-xl">Starts at ₹499/unit</div>
+                <h3 class="font-semibold text-2xl">
+                    <a href="bathroom-deep-cleaning.html" class="hover:text-[#0E7490] transition-colors">Bathroom Deep Clean</a>
+                </h3>
+                <p class="mt-2 text-slate-600">Sanitization and deep stain removal (Starts at ₹499/unit).</p>
+                <div class="mt-5 flex items-center justify-between gap-2">
+                    <a href="bathroom-deep-cleaning.html"
+                        class="px-5 py-2 text-sm font-semibold border border-[#F97316] text-[#F97316] hover:bg-[#F97316] hover:text-white rounded-2xl transition-all">View
+                        Plans</a>
                     <button onclick="scrollToContactAndSelect('Bathroom Deep Clean')"
                         class="px-5 py-2 text-sm font-semibold border border-[#0E7490] text-[#0E7490] hover:bg-[#0E7490] hover:text-white rounded-2xl transition-all">Book
                         Now</button>
@@ -195,31 +218,20 @@
                 <div class="w-12 h-12 flex items-center justify-center bg-orange-100 text-[#F97316] rounded-2xl mb-6">
                     <i class="fa-solid fa-broom fa-lg"></i>
                 </div>
-                <h3 class="font-semibold text-2xl">Maid Services</h3>
-                <p class="mt-2 text-slate-600">Professional, verified, and reliable housekeeping help.</p>
-                <div class="mt-5 flex items-center justify-between">
-                    <div class="font-bold text-xl">Starts at ₹799</div>
+                <h3 class="font-semibold text-2xl">
+                    <a href="maid-services.html" class="hover:text-[#0E7490] transition-colors">Maid Services</a>
+                </h3>
+                <p class="mt-2 text-slate-600">Dish wash + floor cleaning + mopping (2 BHK from ₹699, 3 BHK from ₹799).</p>
+                <div class="mt-5 flex items-center justify-between gap-2">
+                    <a href="maid-services.html"
+                        class="px-5 py-2 text-sm font-semibold border border-[#F97316] text-[#F97316] hover:bg-[#F97316] hover:text-white rounded-2xl transition-all">View
+                        Plans</a>
                     <button onclick="scrollToContactAndSelect('Maid Services')"
                         class="px-5 py-2 text-sm font-semibold border border-[#0E7490] text-[#0E7490] hover:bg-[#0E7490] hover:text-white rounded-2xl transition-all">Book
                         Now</button>
                 </div>
             </div>
 
-            <!-- Window Cleaning -->
-            <div data-aos="fade-up" data-aos-delay="500"
-                class="bg-white border p-6 rounded-3xl relative overflow-hidden group">
-                <div class="w-12 h-12 flex items-center justify-center bg-orange-100 text-[#F97316] rounded-2xl mb-6">
-                    <i class="fa-solid fa-spray-can-sparkles fa-lg"></i>
-                </div>
-                <h3 class="font-semibold text-2xl">Window Cleaning</h3>
-                <p class="mt-2 text-slate-600">Crystal clear views inside and out.</p>
-                <div class="mt-5 flex items-center justify-between">
-                    <div class="font-bold text-xl">Starts at ₹499/hr</div>
-                    <button onclick="scrollToContactAndSelect('Window Cleaning')"
-                        class="px-5 py-2 text-sm font-semibold border border-[#0E7490] text-[#0E7490] hover:bg-[#0E7490] hover:text-white rounded-2xl transition-all">Book
-                        Now</button>
-                </div>
-            </div>
 
             <!-- Move In / Move Out -->
             <div data-aos="fade-up" data-aos-delay="600"
@@ -227,10 +239,14 @@
                 <div class="w-12 h-12 flex items-center justify-center bg-orange-100 text-[#F97316] rounded-2xl mb-6">
                     <i class="fa-solid fa-box-open fa-lg"></i>
                 </div>
-                <h3 class="font-semibold text-2xl">Move In / Move Out</h3>
-                <p class="mt-2 text-slate-600">Get your deposit back with our deep clean.</p>
-                <div class="mt-5 flex items-center justify-between">
-                    <div class="font-bold text-xl">Starts at ₹2999</div>
+                <h3 class="font-semibold text-2xl">
+                    <a href="move-in-move-out.html" class="hover:text-[#0E7490] transition-colors">Move In / Move Out</a>
+                </h3>
+                <p class="mt-2 text-slate-600">Empty-home deposit-back clean (2 BHK ₹3,999, 3 BHK ₹5,999).</p>
+                <div class="mt-5 flex items-center justify-between gap-2">
+                    <a href="move-in-move-out.html"
+                        class="px-5 py-2 text-sm font-semibold border border-[#F97316] text-[#F97316] hover:bg-[#F97316] hover:text-white rounded-2xl transition-all">View
+                        Plans</a>
                     <button onclick="scrollToContactAndSelect('Move In / Move Out')"
                         class="px-5 py-2 text-sm font-semibold border border-[#0E7490] text-[#0E7490] hover:bg-[#0E7490] hover:text-white rounded-2xl transition-all">Book
                         Now</button>
@@ -243,10 +259,14 @@
                 <div class="w-12 h-12 flex items-center justify-center bg-orange-100 text-[#F97316] rounded-2xl mb-6">
                     <i class="fa-solid fa-fire-burner fa-lg"></i>
                 </div>
-                <h3 class="font-semibold text-2xl">Cooking &amp; Meal Prep</h3>
-                <p class="mt-2 text-slate-600">Fresh, hygienic home-cooked meals prepared in your kitchen.</p>
-                <div class="mt-5 flex items-center justify-between">
-                    <div class="font-bold text-xl">Starts at ₹5999/month</div>
+                <h3 class="font-semibold text-2xl">
+                    <a href="cooking-meal-prep.html" class="hover:text-[#0E7490] transition-colors">Cooking &amp; Meal Prep</a>
+                </h3>
+                <p class="mt-2 text-slate-600">Fresh, hygienic home-cooked meals (1 visit ₹5,999–₹7,999, 2 visits ₹9,999–₹11,999/mo).</p>
+                <div class="mt-5 flex items-center justify-between gap-2">
+                    <a href="cooking-meal-prep.html"
+                        class="px-5 py-2 text-sm font-semibold border border-[#F97316] text-[#F97316] hover:bg-[#F97316] hover:text-white rounded-2xl transition-all">View
+                        Plans</a>
                     <button onclick="scrollToContactAndSelect('Cooking &amp; Meal Prep')"
                         class="px-5 py-2 text-sm font-semibold border border-[#0E7490] text-[#0E7490] hover:bg-[#0E7490] hover:text-white rounded-2xl transition-all">Book
                         Now</button>
@@ -384,13 +404,12 @@
                         <select id="service" onchange="handleMainFormServiceChange()" required
                             class="w-full px-4 py-3 border border-slate-300 rounded-2xl">
                             <option value="">Choose a service</option>
-                            <option value="Dish Washing &amp; Kitchen">Dish Washing &amp; Kitchen (₹499/hr)</option>
-                            <option value="Cooking &amp; Meal Prep">Cooking &amp; Meal Prep (₹5999/month)</option>
-                            <option value="Full House Cleaning">Full House Cleaning (Starts at ₹2999)</option>
+                            <option value="Dish Washing &amp; Kitchen">Dish Washing &amp; Kitchen (Starts at ₹4,999/month)</option>
+                            <option value="Cooking &amp; Meal Prep">Cooking &amp; Meal Prep (₹5,999 – ₹11,999/month)</option>
+                            <option value="Full House Cleaning">Full House Cleaning (Starts at ₹2,999)</option>
                             <option value="Bathroom Deep Clean">Bathroom Deep Clean (₹499/unit)</option>
-                            <option value="Maid Services">Maid Services (Starts at ₹799)</option>
-                            <option value="Window Cleaning">Window Cleaning (₹499/hr)</option>
-                            <option value="Move In / Move Out">Move In / Move Out (Starts at ₹2999)</option>
+                            <option value="Maid Services">Maid Services (2 BHK ₹699 | 3 BHK ₹799)</option>
+                            <option value="Move In / Move Out">Move In / Move Out (2 BHK ₹3,999 | 3 BHK ₹5,999)</option>
                         </select>
                     </div>
                 </div>
@@ -402,8 +421,7 @@
                             <label class="block text-sm font-semibold mb-2">Plan Type</label>
                             <select id="main-plan-type" onchange="calculateMainFormPrice()"
                                 class="w-full px-4 py-3 border border-slate-300 rounded-2xl">
-                                <option value="one-day">One Day Plan (₹499/hr)</option>
-                                <option value="one-month">One Month Plan (₹4999 flat)</option>
+                                <option value="one-month">One Month Plan (Starts at ₹4,999/month)</option>
                             </select>
                         </div>
                         <div id="main-hours-wrapper">
@@ -412,9 +430,19 @@
                                 onchange="calculateMainFormPrice()"
                                 class="w-full px-4 py-3 border border-slate-300 rounded-2xl">
                         </div>
+                        <div id="main-members-wrapper" class="hidden">
+                            <label class="block text-sm font-semibold mb-2">Number of Members *</label>
+                            <select id="main-members-count" onchange="calculateMainFormPrice()"
+                                class="w-full px-4 py-3 border border-slate-300 rounded-2xl bg-white">
+                                <option value="2">2 Members</option>
+                                <option value="3">3 Members</option>
+                                <option value="4">4 Members</option>
+                                <option value="5">5+ Members</option>
+                            </select>
+                        </div>
                     </div>
                     <div class="mt-4 text-[#0E7490]">Estimated Price: <span id="main-price-display"
-                            class="font-bold">₹499</span></div>
+                            class="font-bold">Starts at ₹4,999</span></div>
                 </div>
 
                 <!-- Home Size Estimator Fields (Full House & Move In/Out) -->
@@ -424,10 +452,16 @@
                         <label class="block text-sm font-semibold mb-2 text-slate-800">Select Home Size *</label>
                         <select id="main-home-size" onchange="calculateMainFormPrice()"
                             class="w-full px-4 py-3 border border-slate-300 rounded-2xl bg-white font-medium">
-                            <option value="1 BHK (₹2,999)" data-price="2999">1 BHK — ₹2,999</option>
-                            <option value="2 BHK (₹3,999)" data-price="3999">2 BHK — ₹3,999</option>
-                            <option value="3 BHK (₹4,999)" data-price="4999">3 BHK — ₹4,999</option>
-                            <option value="4 BHK / Villa (₹6,999)" data-price="6999">4 BHK / Villa — ₹6,999</option>
+                            <optgroup label="Standard Cleaning">
+                                <option value="1 BHK (₹2,999)" data-price="2999">1 BHK — ₹2,999</option>
+                                <option value="2 BHK (₹3,999)" data-price="3999">2 BHK — ₹3,999</option>
+                                <option value="3 BHK (₹4,999)" data-price="4999">3 BHK — ₹4,999</option>
+                                <option value="4 BHK / Villa (₹6,999)" data-price="6999">4 BHK / Villa — ₹6,999</option>
+                            </optgroup>
+                            <optgroup label="Deep Cleaning">
+                                <option value="2 BHK Deep Cleaning (Starts at ₹9,999)" data-price="9999" data-starts="true">2 BHK Deep Cleaning — Starts at ₹9,999</option>
+                                <option value="3 BHK Deep Cleaning (Starts at ₹19,999)" data-price="19999" data-starts="true">3 BHK Deep Cleaning — Starts at ₹19,999</option>
+                            </optgroup>
                         </select>
                     </div>
                     <div class="mt-4 text-[#0E7490] font-semibold text-base">Estimated Price: <span
@@ -443,9 +477,16 @@
                 <div id="form-status-message"
                     class="hidden mt-6 p-4 rounded-2xl font-semibold text-center transition-all"></div>
 
-                <button type="submit" class="mt-8 w-full py-4 bg-[#F97316] text-white font-bold text-lg rounded-3xl">
-                    Submit Booking Request
-                </button>
+                <div class="mt-8 grid sm:grid-cols-2 gap-3">
+                    <button type="submit" class="w-full py-4 bg-[#F97316] hover:bg-orange-600 text-white font-bold text-base rounded-3xl transition-colors cursor-pointer">
+                        Submit Booking Request
+                    </button>
+                    <button type="button" onclick="bookMainFormViaWhatsApp()"
+                        class="w-full py-4 bg-[#25D366] hover:bg-emerald-600 text-white font-bold text-base rounded-3xl transition-colors cursor-pointer flex items-center justify-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-xl"></i>
+                        <span>Book via WhatsApp</span>
+                    </button>
+                </div>
             </form>
         </div>
     </div>
@@ -681,14 +722,16 @@
                 <div class="min-w-0">
                     <h4 class="text-white font-semibold mb-6">Services</h4>
                     <ul class="space-y-4 text-sm">
-                        <li><a href="#services" class="hover:text-[#F97316] transition-colors">Dish Washing</a></li>
-                        <li><a href="#services" class="hover:text-[#F97316] transition-colors">Cooking Service</a></li>
-                        <li><a href="coming-soon.html" class="hover:text-[#F97316] transition-colors">Deep Cleaning</a>
+                        <li><a href="dish-washing.html" class="hover:text-[#F97316] transition-colors">Dish Washing</a></li>
+                        <li><a href="cooking-meal-prep.html" class="hover:text-[#F97316] transition-colors">Cooking Service</a></li>
+                        <li><a href="full-house-cleaning.html" class="hover:text-[#F97316] transition-colors">Deep Cleaning</a>
                         </li>
-                        <li><a href="coming-soon.html" class="hover:text-[#F97316] transition-colors">Move In/Out</a>
+                        <li><a href="bathroom-deep-cleaning.html" class="hover:text-[#F97316] transition-colors">Bathroom Deep Clean</a>
                         </li>
-                        <li><a href="coming-soon.html" class="hover:text-[#F97316] transition-colors">Window
-                                Cleaning</a></li>
+                        <li><a href="maid-services.html" class="hover:text-[#F97316] transition-colors">Maid Services</a>
+                        </li>
+                        <li><a href="move-in-move-out.html" class="hover:text-[#F97316] transition-colors">Move In/Out</a>
+                        </li>
                     </ul>
                 </div>
 
@@ -885,6 +928,15 @@
             });
         }
 
+        function toggleMobileMenu() {
+            document.getElementById('mobile-menu')?.classList.toggle('hidden');
+        }
+
+        (function setMinBookingDate() {
+            const dateInput = document.getElementById('date');
+            if (dateInput) dateInput.min = new Date().toISOString().split('T')[0];
+        })();
+
         function scrollToContactAndSelect(serviceName) {
             document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
             setTimeout(() => {
@@ -906,21 +958,76 @@
                     const currentPlan = planSelect.value;
                     if (service.includes('Cooking')) {
                         planSelect.innerHTML = `
-                            <option value="one-month">One Month Plan (₹5999/month)</option>
-                            <option value="one-day">One Day Plan (₹199/hr)</option>
+                            <option value="one-visit-daily">1 Visit / Day (₹5,999 – ₹7,999/month)</option>
+                            <option value="two-visits-daily">2 Visits / Day (₹9,999 – ₹11,999/month)</option>
+                            <option value="one-time-visit">One-Time / Trial Visit (₹399 – ₹599)</option>
                         `;
-                        planSelect.value = (currentPlan === 'one-day') ? 'one-day' : 'one-month';
+                        planSelect.value = ['one-visit-daily', 'two-visits-daily', 'one-time-visit'].includes(currentPlan)
+                            ? currentPlan
+                            : 'one-visit-daily';
                     } else {
                         planSelect.innerHTML = `
-                            <option value="one-day">One Day Plan (₹499/hr)</option>
-                            <option value="one-month">One Month Plan (₹4999 flat)</option>
+                            <option value="one-month">One Month Plan (Starts at ₹4,999/month)</option>
                         `;
-                        planSelect.value = (currentPlan === 'one-month') ? 'one-month' : 'one-day';
+                        planSelect.value = 'one-month';
                     }
                 }
-            } else if (service.includes('House') || service.includes('Move')) {
+            } else if (service.includes('House') || service.includes('Move') || service.includes('Maid') || service.includes('Bathroom')) {
                 dishFields?.classList.add('hidden');
                 houseFields?.classList.remove('hidden');
+                const homeSizeSelect = document.getElementById('main-home-size');
+                const houseLabel = houseFields?.querySelector('label');
+                if (houseLabel) {
+                    houseLabel.textContent = service.includes('Bathroom') ? 'Number of Bathrooms *' : 'Select Home Size *';
+                }
+                if (homeSizeSelect) {
+                    const currentSize = homeSizeSelect.value;
+                    if (service.includes('Bathroom')) {
+                        homeSizeSelect.innerHTML = `
+                            <option value="1 Bathroom (₹499)" data-price="499">1 Bathroom — ₹499</option>
+                            <option value="2 Bathrooms (₹998)" data-price="998">2 Bathrooms — ₹998</option>
+                            <option value="3 Bathrooms (₹1,497)" data-price="1497">3 Bathrooms — ₹1,497</option>
+                            <option value="4 Bathrooms (₹1,996)" data-price="1996">4 Bathrooms — ₹1,996</option>
+                        `;
+                        if ([...homeSizeSelect.options].some(o => o.value === currentSize)) {
+                            homeSizeSelect.value = currentSize;
+                        }
+                    } else if (service.includes('Maid')) {
+                        homeSizeSelect.innerHTML = `
+                            <option value="2 BHK Maid Service (Dish Wash + Floor Cleaning + Mopping — ₹699)" data-price="699" data-starts="true">2 BHK (Dish Wash + Floor Cleaning + Mopping) — Starts at ₹699</option>
+                            <option value="3 BHK Maid Service (Dish Wash + Floor Cleaning + Mopping — ₹799)" data-price="799" data-starts="true">3 BHK (Dish Wash + Floor Cleaning + Mopping) — Starts at ₹799</option>
+                        `;
+                        if ([...homeSizeSelect.options].some(o => o.value === currentSize)) {
+                            homeSizeSelect.value = currentSize;
+                        }
+                    } else if (service.includes('Move')) {
+                        homeSizeSelect.innerHTML = `
+                            <option value="2 BHK Move In / Move Out (₹3,999)" data-price="3999">2 BHK Move In / Move Out — ₹3,999</option>
+                            <option value="3 BHK Move In / Move Out (₹5,999)" data-price="5999">3 BHK Move In / Move Out — ₹5,999</option>
+                            <option value="1 BHK Move In / Move Out (₹2,999)" data-price="2999">1 BHK Move In / Move Out — ₹2,999</option>
+                            <option value="4 BHK / Villa Move In / Move Out (₹7,999)" data-price="7999">4 BHK / Villa Move In / Move Out — ₹7,999</option>
+                        `;
+                        if ([...homeSizeSelect.options].some(o => o.value === currentSize)) {
+                            homeSizeSelect.value = currentSize;
+                        }
+                    } else {
+                        homeSizeSelect.innerHTML = `
+                            <optgroup label="Standard Cleaning">
+                                <option value="1 BHK (₹2,999)" data-price="2999">1 BHK — ₹2,999</option>
+                                <option value="2 BHK (₹3,999)" data-price="3999">2 BHK — ₹3,999</option>
+                                <option value="3 BHK (₹4,999)" data-price="4999">3 BHK — ₹4,999</option>
+                                <option value="4 BHK / Villa (₹6,999)" data-price="6999">4 BHK / Villa — ₹6,999</option>
+                            </optgroup>
+                            <optgroup label="Deep Cleaning">
+                                <option value="2 BHK Deep Cleaning (Starts at ₹9,999)" data-price="9999" data-starts="true">2 BHK Deep Cleaning — Starts at ₹9,999</option>
+                                <option value="3 BHK Deep Cleaning (Starts at ₹19,999)" data-price="19999" data-starts="true">3 BHK Deep Cleaning — Starts at ₹19,999</option>
+                            </optgroup>
+                        `;
+                        if ([...homeSizeSelect.options].some(o => o.value === currentSize)) {
+                            homeSizeSelect.value = currentSize;
+                        }
+                    }
+                }
             } else {
                 dishFields?.classList.add('hidden');
                 houseFields?.classList.add('hidden');
@@ -933,11 +1040,12 @@
             const dishPriceEl = document.getElementById('main-price-display');
             const housePriceEl = document.getElementById('house-price-display');
 
-            if (service.includes('House') || service.includes('Move')) {
+            if (service.includes('House') || service.includes('Move') || service.includes('Maid') || service.includes('Bathroom')) {
                 const homeSizeSelect = document.getElementById('main-home-size');
                 const selectedOption = homeSizeSelect?.options[homeSizeSelect.selectedIndex];
                 const rawPrice = selectedOption?.getAttribute('data-price') || '2999';
-                const formattedPrice = '₹' + Number(rawPrice).toLocaleString('en-IN');
+                const isStarts = selectedOption?.getAttribute('data-starts') === 'true';
+                const formattedPrice = (isStarts ? 'Starts at ₹' : '₹') + Number(rawPrice).toLocaleString('en-IN');
                 if (housePriceEl) housePriceEl.textContent = formattedPrice;
                 return;
             }
@@ -945,38 +1053,63 @@
             if (service.includes('Dish') || service.includes('Cooking')) {
                 const plan = document.getElementById('main-plan-type').value;
                 const hoursWrapper = document.getElementById('main-hours-wrapper');
-                const selectedDate = document.getElementById('date').value;
-                const selectedTime = document.getElementById('time').value;
+                const membersWrapper = document.getElementById('main-members-wrapper');
 
-                // Free Promo Slot Check: 12th July 2026 between 9:00 AM and 1:00 PM
-                const isPromoDate = (selectedDate === '2026-07-12');
-                const promoSlots = ['09:00 AM', '10:00 AM', '11:00 AM', '12:00 PM', '01:00 PM'];
-                const isPromoTime = promoSlots.includes(selectedTime);
-
-                if (isPromoDate && isPromoTime) {
-                    if (dishPriceEl) dishPriceEl.textContent = '₹0 (Free Promo Slot!)';
-                    if (plan === 'one-month') {
-                        if (hoursWrapper) hoursWrapper.classList.add('hidden');
-                    } else {
-                        if (hoursWrapper) hoursWrapper.classList.remove('hidden');
-                    }
-                    return;
-                }
-
-                if (plan === 'one-month') {
-                    const monthlyPrice = service.includes('Cooking') ? '₹5999' : '₹4999';
-                    if (dishPriceEl) dishPriceEl.textContent = monthlyPrice;
+                if (service.includes('Dish')) {
                     if (hoursWrapper) hoursWrapper.classList.add('hidden');
+                    if (membersWrapper) membersWrapper.classList.add('hidden');
+                    if (dishPriceEl) dishPriceEl.textContent = 'Starts at ₹4,999';
                     return;
                 }
 
-                if (hoursWrapper) hoursWrapper.classList.remove('hidden');
-                const hours = parseInt(document.getElementById('main-hours-count').value) || 1;
-                const hourlyRate = service.includes('Cooking') ? 199 : 499;
-                const total = hours * hourlyRate;
+                // Cooking & Meal Prep
+                if (hoursWrapper) hoursWrapper.classList.add('hidden');
+                if (plan === 'one-time-visit') {
+                    if (membersWrapper) membersWrapper.classList.add('hidden');
+                    if (dishPriceEl) dishPriceEl.textContent = '₹399 – ₹599 / visit';
+                    return;
+                }
 
-                if (dishPriceEl) dishPriceEl.textContent = '₹' + total;
+                if (membersWrapper) membersWrapper.classList.remove('hidden');
+                const members = parseInt(document.getElementById('main-members-count')?.value, 10) || 2;
+                const extraMembers = Math.max(0, members - 2);
+                const baseMin = plan === 'two-visits-daily' ? 9999 : 5999;
+                const baseMax = plan === 'two-visits-daily' ? 11999 : 7999;
+                const minPrice = baseMin + extraMembers * 1000;
+                const maxPrice = baseMax + extraMembers * 1500;
+                const suffix = members >= 5 ? '+ / month' : ' / month';
+                if (dishPriceEl) {
+                    dishPriceEl.textContent = `₹${minPrice.toLocaleString('en-IN')} – ₹${maxPrice.toLocaleString('en-IN')}${suffix}`;
+                }
             }
+        }
+
+        function getMainFormPriceText(service) {
+            if (service.includes('House') || service.includes('Move') || service.includes('Maid') || service.includes('Bathroom')) {
+                return document.getElementById('house-price-display')?.textContent || '';
+            }
+            if (service.includes('Dish') || service.includes('Cooking')) {
+                return document.getElementById('main-price-display')?.textContent || '';
+            }
+            return '';
+        }
+
+        function bookMainFormViaWhatsApp() {
+            const service = document.getElementById('service')?.value || 'Home Cleaning';
+            const name = document.getElementById('full-name')?.value.trim() || '';
+            const area = document.getElementById('location')?.value.trim() || '';
+            const date = document.getElementById('date')?.value || '';
+            const time = document.getElementById('time')?.value || '';
+            const price = getMainFormPriceText(service);
+            let detail = '';
+            if (service.includes('House') || service.includes('Move') || service.includes('Maid') || service.includes('Bathroom')) {
+                detail = document.getElementById('main-home-size')?.value || '';
+            } else if (service.includes('Dish') || service.includes('Cooking')) {
+                const planSelect = document.getElementById('main-plan-type');
+                detail = planSelect?.options[planSelect.selectedIndex]?.text || '';
+            }
+            const msg = `Hi HomeSparks, I want to book ${service}${detail ? ' (' + detail + ')' : ''}.${price ? ' Estimated Cost: ' + price + '.' : ''}${date ? ' Date: ' + date : ''}${time ? ' Time: ' + time : ''}${area ? ' Area: ' + area : ''}${name ? ' Name: ' + name : ''}`;
+            window.open('https://wa.me/918985571372?text=' + encodeURIComponent(msg), '_blank');
         }
 
         async function submitContactForm(e) {
@@ -988,14 +1121,14 @@
             btn.disabled = true;
 
             const service = document.getElementById('service').value;
-            let finalPrice = '';
-            if (service.includes('House') || service.includes('Move')) {
-                finalPrice = document.getElementById('house-price-display')?.textContent || '';
-            } else if (service.includes('Dish') || service.includes('Cooking')) {
-                finalPrice = document.getElementById('main-price-display')?.textContent || '';
-            } else if (service.includes('Maid')) {
-                finalPrice = '₹799';
-            }
+            const finalPrice = getMainFormPriceText(service);
+
+            const dishFields = document.getElementById('main-dishwash-fields');
+            const hoursWrapper = document.getElementById('main-hours-wrapper');
+            const membersWrapper = document.getElementById('main-members-wrapper');
+            const hasHours = dishFields && !dishFields.classList.contains('hidden') && hoursWrapper && !hoursWrapper.classList.contains('hidden');
+            const hasMembers = dishFields && !dishFields.classList.contains('hidden') && membersWrapper && !membersWrapper.classList.contains('hidden');
+            const membersVal = document.getElementById('main-members-count')?.value || '';
 
             const formData = {
                 fullName: document.getElementById('full-name').value,
@@ -1007,9 +1140,9 @@
                 selectService: service,
                 planType: document.getElementById('main-plan-type')?.value || '',
                 homeSize: document.getElementById('main-home-size')?.value || '',
-                numberOfPeople: '',
+                numberOfPeople: hasMembers ? (membersVal === '5' ? '5+ Members' : `${membersVal} Members`) : '',
                 numberOfDishes: '',
-                hoursCount: document.getElementById('main-hours-count')?.value || '',
+                hoursCount: hasHours ? (document.getElementById('main-hours-count')?.value || '') : '',
                 price: finalPrice,
                 message: document.getElementById('message').value,
                 timestamp: new Date().toLocaleString()
@@ -1040,6 +1173,13 @@
 
     </script>
 
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/918985571372?text=Hi%20HomeSparks,%20I%20would%20like%20to%20book%20a%20service."
+        target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp"
+        class="fixed bottom-5 right-5 z-50 w-14 h-14 bg-[#25D366] hover:bg-emerald-600 text-white rounded-full shadow-lg hover:shadow-xl flex items-center justify-center transition-all hover:scale-105">
+        <i class="fa-brands fa-whatsapp text-3xl"></i>
+    </a>
+
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script>
         AOS.init({
@@ -1049,7 +1189,5 @@
         });
     </script>
 </body>
-
-</html>
 
 </html>
